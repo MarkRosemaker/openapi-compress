@@ -3,11 +3,11 @@ module github.com/MarkRosemaker/openapi-compress
 go 1.27
 
 require (
-	github.com/MarkRosemaker/cassette v0.0.0-20261127170207-3afd4a75907a
+	github.com/MarkRosemaker/cassette v0.0.0-20261204152234-9717abc5a027
 	github.com/MarkRosemaker/openapi v0.0.0-20261201230310-255e8e872d18
 	github.com/MarkRosemaker/openapi-compare v0.0.0-20261201230353-201e6220f744
 	github.com/MarkRosemaker/openapi-edit v0.0.0-20261201230354-3028303e3e25
-	github.com/MarkRosemaker/openapi-enrich v0.0.0-20261201230452-35bcd6542947
+	github.com/MarkRosemaker/openapi-enrich v0.0.0-20261204153452-050d133a9ee5
 )
 
 require (
