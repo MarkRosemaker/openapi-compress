@@ -14,8 +14,8 @@ github.com/MarkRosemaker/openapi-compare v0.0.0-20261204161621-203daed78f26 h1:5
 github.com/MarkRosemaker/openapi-compare v0.0.0-20261204161621-203daed78f26/go.mod h1:/66F4hLUKa9MyP7A6thitfiPlle+Uj4ZXMlVS8/sZyM=
 github.com/MarkRosemaker/openapi-edit v0.0.0-20261204161622-8740e0d919d3 h1:jc/NFpQRn90S0x6jF0tTbfOmnsWNMKUUVJPHLtXp3xY=
 github.com/MarkRosemaker/openapi-edit v0.0.0-20261204161622-8740e0d919d3/go.mod h1:agSGn1uR8Z7G/dIr6OKE03sQibsbXA8R3ADNjnEYBM8=
-github.com/MarkRosemaker/openapi-enrich v0.0.0-20261204161733-e0fad584f984 h1:bwu9o3PlxIoc7EAe93CsZzkBuiUKogAvKp5JCYqskF8=
-github.com/MarkRosemaker/openapi-enrich v0.0.0-20261204161733-e0fad584f984/go.mod h1:g/g5/n/bkU3FJUKbJ+igEkn74OfuTx+1LoRrcBW8gLw=
+github.com/MarkRosemaker/openapi-enrich v0.0.0-20261204193757-c104f1254c4a h1:RDQT40S3WOdPvazgBwfzcgQnAGJMNjM3DiYXBcNerUk=
+github.com/MarkRosemaker/openapi-enrich v0.0.0-20261204193757-c104f1254c4a/go.mod h1:g/g5/n/bkU3FJUKbJ+igEkn74OfuTx+1LoRrcBW8gLw=
 github.com/MarkRosemaker/openapi-merge v0.0.0-20261204161621-d9e75d0bb7c7 h1:HB7YJfeEesPc5oyYgRKtxh4V7Wm94fmy1nwZZPK3vPw=
 github.com/MarkRosemaker/openapi-merge v0.0.0-20261204161621-d9e75d0bb7c7/go.mod h1:ktIECMiTeLpECzqjrNf02ScdWuaoexjaFmznyh4fNAE=
 github.com/MarkRosemaker/ordmap v0.0.0-20261204161443-8f1fb63f5f03 h1:q4yyWjRGIKWmasPlYcUhAyBA71dsrVR9+yknWVl3nxE=

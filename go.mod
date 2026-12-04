@@ -7,7 +7,7 @@ require (
 	github.com/MarkRosemaker/openapi v0.0.0-20261204161533-991f487ea0b5
 	github.com/MarkRosemaker/openapi-compare v0.0.0-20261204161621-203daed78f26
 	github.com/MarkRosemaker/openapi-edit v0.0.0-20261204161622-8740e0d919d3
-	github.com/MarkRosemaker/openapi-enrich v0.0.0-20261204161733-e0fad584f984
+	github.com/MarkRosemaker/openapi-enrich v0.0.0-20261204193757-c104f1254c4a
 )
 
 require (
