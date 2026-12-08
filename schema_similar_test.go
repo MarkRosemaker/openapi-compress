@@ -369,15 +369,6 @@ func TestShortName_Taken(t *testing.T) {
 	}
 }
 
-func schemaKeys(d *openapi.Document) []string {
-	keys := make([]string, 0, len(d.Components.Schemas))
-	for k := range d.Components.Schemas {
-		keys = append(keys, k)
-	}
-
-	return keys
-}
-
 // ─── helpers ─────────────────────────────────────────────────────────────────
 
 func abs(x float64) float64 {
