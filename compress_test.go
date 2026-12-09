@@ -68,9 +68,7 @@ func toJSON(t *testing.T, doc *openapi.Document) []byte {
 		t.Fatal(err)
 	}
 
-	got := append(b, '\n')
-
-	return got
+	return append(b, '\n')
 }
 
 // firstDifference describes the first line in which got and want differ, if any.
