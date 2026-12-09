@@ -19,16 +19,12 @@ func stringSchema() *openapi.Schema {
 
 // objectSchema builds an object schema with the given required properties.
 // All listed properties are set to inline string schemas and marked required.
-func objectSchema(required []string, optional ...string) *openapi.Schema {
+func objectSchema(required []string) *openapi.Schema {
 	s := &openapi.Schema{
 		Type:     openapi.TypeObject,
 		Required: append([]string(nil), required...),
 	}
 	for _, name := range required {
-		s.Properties.Set(name, stringSchema())
-	}
-
-	for _, name := range optional {
 		s.Properties.Set(name, stringSchema())
 	}
 
@@ -255,7 +251,7 @@ func TestMergeSchemas_IntegerPlusNumberBecomesNumber(t *testing.T) {
 // schemas merge at a permissive threshold but not at a strict one.
 //
 // Schema A: {shared, onlyA} all required  → sim with B = 1/3 ≈ 0.333
-// Schema B: {shared, onlyB} all required
+// Schema B: {shared, onlyB} all required.
 func TestDocument_ThresholdDependent(t *testing.T) {
 	makeDoc := func() *openapi.Document {
 		return minimalDocument(map[string]*openapi.Schema{
