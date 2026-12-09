@@ -3,26 +3,25 @@ module github.com/MarkRosemaker/openapi-compress
 go 1.27
 
 require (
-	github.com/MarkRosemaker/cassette v0.0.0-20261209133237-d8b846b9a088
+	github.com/MarkRosemaker/cassette v0.0.0-20261209150912-4d659c6f2546
 	github.com/MarkRosemaker/openapi v0.0.0-20261209133355-24b8278f641f
-	github.com/MarkRosemaker/openapi-compare v0.0.0-20261209133631-c2956a615df9
-	github.com/MarkRosemaker/openapi-edit v0.0.0-20261209133634-ab6f691f9598
-	github.com/MarkRosemaker/openapi-enrich v0.0.0-20261209133827-ed6fccf247d7
+	github.com/MarkRosemaker/openapi-compare v0.0.0-20261209151401-cb3bc4d79f0f
+	github.com/MarkRosemaker/openapi-edit v0.0.0-20261209151404-d955852322a7
+	github.com/MarkRosemaker/openapi-enrich v0.0.0-20261209151605-9f1da4c15583
 )
 
 require (
 	cloud.google.com/go v0.123.0 // indirect
-	github.com/MarkRosemaker/errpath v0.0.0-20261209132955-ed8288afcb50 // indirect
-	github.com/MarkRosemaker/json2yaml v0.0.0-20261209133004-360c767b3b51 // indirect
-	github.com/MarkRosemaker/jsonutil v0.0.0-20261209133006-8fd7e6771304 // indirect
-	github.com/MarkRosemaker/openapi-merge v0.0.0-20261209133632-448a4b9c2e5f // indirect
-	github.com/MarkRosemaker/ordmap v0.0.0-20261209133114-230803835599 // indirect
-	github.com/MarkRosemaker/yaml v0.0.0-20261209133206-71f10cbeebd1 // indirect
-	github.com/MarkRosemaker/yaml2json v0.0.0-20261209133004-1c607f911747 // indirect
+	github.com/MarkRosemaker/errpath v0.0.0-20261209150618-2dd485f52353 // indirect
+	github.com/MarkRosemaker/json2yaml v0.0.0-20261209150629-3709140f2747 // indirect
+	github.com/MarkRosemaker/jsonutil v0.0.0-20261209150631-6517a100f848 // indirect
+	github.com/MarkRosemaker/openapi-merge v0.0.0-20261209135427-6f4d90db061a // indirect
+	github.com/MarkRosemaker/ordmap v0.0.0-20261209150725-560194fd7e9d // indirect
+	github.com/MarkRosemaker/yaml v0.0.0-20261209150852-4080d06f4b6b // indirect
+	github.com/MarkRosemaker/yaml2json v0.0.0-20261209150629-9ab7272a6968 // indirect
 	github.com/ettle/strcase v0.2.0 // indirect
-	github.com/go-api-libs/api v0.0.0-20261209133429-c8c7f7dce918 // indirect
-	github.com/go-api-libs/types v0.0.0-20261209132955-9f25fae51ffd // indirect
-	golang.org/x/exp v0.0.0-20261206190424-7640f1e0f9bf // indirect
+	github.com/go-api-libs/api v0.0.0-20261209151121-c58209d1bc68 // indirect
+	github.com/go-api-libs/types v0.0.0-20261209150618-07fd588e9b89 // indirect
 	golang.org/x/net v0.64.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
