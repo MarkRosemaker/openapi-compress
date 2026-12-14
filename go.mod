@@ -3,11 +3,11 @@ module github.com/MarkRosemaker/openapi-compress
 go 1.27
 
 require (
-	github.com/MarkRosemaker/cassette v0.0.0-20261210170607-c10ce15d87f0
+	github.com/MarkRosemaker/cassette v0.0.0-20261214121153-2398f13c98b2
 	github.com/MarkRosemaker/openapi v0.0.0-20261210170657-644b4cf27455
 	github.com/MarkRosemaker/openapi-compare v0.0.0-20261210171052-7886555a3606
 	github.com/MarkRosemaker/openapi-edit v0.0.0-20261210171053-406a6d10fc1c
-	github.com/MarkRosemaker/openapi-enrich v0.0.0-20261210184038-dfd9f8692d0d
+	github.com/MarkRosemaker/openapi-enrich v0.0.0-20261214141901-6417007555ed
 )
 
 require (
@@ -20,7 +20,7 @@ require (
 	github.com/MarkRosemaker/yaml v0.0.0-20261210170536-9b896b41ba4d // indirect
 	github.com/MarkRosemaker/yaml2json v0.0.0-20261210170349-a62ec2e50273 // indirect
 	github.com/ettle/strcase v0.2.0 // indirect
-	github.com/go-api-libs/api v0.0.0-20261210170812-cb573007f9a4 // indirect
+	github.com/go-api-libs/api v0.0.0-20261214141721-2db3f4790beb // indirect
 	github.com/go-api-libs/types v0.0.0-20261210170348-de58b310453c // indirect
 	golang.org/x/net v0.65.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
