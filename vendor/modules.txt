@@ -22,7 +22,7 @@ github.com/MarkRosemaker/openapi-compare/schema
 # github.com/MarkRosemaker/openapi-edit v0.0.0-20261214170703-7aaa1718056e
 ## explicit; go 1.27
 github.com/MarkRosemaker/openapi-edit
-# github.com/MarkRosemaker/openapi-enrich v0.0.0-20261214170943-286c902e7f8b
+# github.com/MarkRosemaker/openapi-enrich v0.0.0-20261215021312-ae3cee512c82
 ## explicit; go 1.27
 github.com/MarkRosemaker/openapi-enrich
 # github.com/MarkRosemaker/openapi-merge v0.0.0-20261214170701-ea92f52d5929
@@ -40,7 +40,7 @@ github.com/MarkRosemaker/yaml2json
 # github.com/ettle/strcase v0.2.0
 ## explicit; go 1.12
 github.com/ettle/strcase
-# github.com/go-api-libs/api v0.0.0-20261214170555-e8644b981507
+# github.com/go-api-libs/api v0.0.0-20261215012401-2bcf416e5c87
 ## explicit; go 1.27
 github.com/go-api-libs/api/jsonld
 github.com/go-api-libs/api/nextflight
