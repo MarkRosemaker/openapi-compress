@@ -7,7 +7,7 @@ require (
 	github.com/MarkRosemaker/openapi v0.0.0-20261220002259-71a56b889634
 	github.com/MarkRosemaker/openapi-compare v0.0.0-20261220002414-9cdf091ed1d1
 	github.com/MarkRosemaker/openapi-edit v0.0.0-20261220002417-f699e14f5339
-	github.com/MarkRosemaker/openapi-enrich v0.0.0-20261220010559-6234167afdb3
+	github.com/MarkRosemaker/openapi-enrich v0.0.0-20261220023807-a5977ff10688
 )
 
 require (
@@ -20,7 +20,7 @@ require (
 	github.com/MarkRosemaker/yaml v0.0.0-20261220001950-b8b1069d9058 // indirect
 	github.com/MarkRosemaker/yaml2json v0.0.0-20261220001625-f2f4a17eda99 // indirect
 	github.com/ettle/strcase v0.2.0 // indirect
-	github.com/go-api-libs/api v0.0.0-20261220002210-b16544d865ca // indirect
+	github.com/go-api-libs/api v0.0.0-20261220013142-6d43f73f6186 // indirect
 	github.com/go-api-libs/types v0.0.0-20261216170440-824a1e58936d // indirect
 	golang.org/x/net v0.65.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
