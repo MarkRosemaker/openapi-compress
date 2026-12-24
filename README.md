@@ -5,7 +5,7 @@
 
 # openapi-compress
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/MarkRosemaker/openapi-compress.svg)](https://pkg.go.dev/github.com/MarkRosemaker/openapi-compress) ![Code Coverage](https://img.shields.io/badge/coverage-86%25-green) [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
+[![Go Reference](https://pkg.go.dev/badge/github.com/MarkRosemaker/openapi-compress.svg)](https://pkg.go.dev/github.com/MarkRosemaker/openapi-compress) ![Code Coverage](https://img.shields.io/badge/coverage-87%25-green) [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 
 <h3 align="center">One type, one name, one definition.</h3>
 
