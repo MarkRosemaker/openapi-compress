@@ -1,7 +1,7 @@
 - **Deduplicates identical component schemas**, keeping one canonical definition
 - **Merges similar schemas** above a configurable similarity threshold
 - **Rewrites every `$ref`** throughout the document, including deep inside nested schemas
-- **Deduplicates parameters** in the same way
+- **Deduplicates parameters** that are written exactly the same, description included
 - **Shortens the names** of merged schemas, dropping generated noise like `OkJSONResponse`. Where the short
   name is another schema's, `Response`, `Request` or `Body` stays (`PetByPetIDResponse` beside `PetByPetID`), and
   where that is taken too, the name stays as it is rather than gaining a number
@@ -15,10 +15,16 @@ schemas are scored by a weighted Jaccard index over their property names:
 score = Σ weight(p) / |union of property names|
 ```
 
-where a property present in both with the same shape scores `1.0`, and one present
-in both with a different shape scores `0.5`. The threshold steps down gradually,
-running each level until no further merges are found, so the most confident merges
-always happen first.
+where a property present in both with the same shape scores `1.0`, and one that is an
+integer in one and a number in the other, but the same otherwise, scores `0.5`. The
+threshold steps down gradually, running each level until no further merges are found, so
+the most confident merges always happen first.
+
+The merged schema has the properties of both, requires only what both require, and holds
+a number where one had an integer. Two objects that differ in anything else, such as a
+property that is a string in one and a list in the other, `readOnly`, `allOf` or what
+other properties they allow, never merge, however much they share: the result would claim
+of one what is only true of the other.
 
 A bare scalar is never merged: a string, number, integer or boolean with nothing
 but a type and documentation, such as a component `idRequest` that is only

@@ -2,6 +2,7 @@ package compress
 
 import (
 	"encoding/json/jsontext"
+	"slices"
 	"testing"
 
 	"github.com/MarkRosemaker/openapi"
@@ -191,20 +192,21 @@ func TestMergeSchemas_AllRequiredBecomesNone(t *testing.T) {
 }
 
 func TestMergeSchemas_UnionOfProperties(t *testing.T) {
-	// a has {p, q}, b has {q, r, s}. After merge: a has {p, q, r, s}.
+	// a has {p, q}, b has {q} and enough of its own that a random order would show.
 	a := objectSchema([]string{"p", "q"})
-	b := objectSchema([]string{"q", "r", "s"})
+	b := objectSchema([]string{"q", "r", "s", "t", "u", "v", "w", "x", "y", "z", "a", "b", "c"})
 
 	mergeSchemas(a, b)
 
-	for _, name := range []string{"p", "q", "r", "s"} {
-		if _, ok := a.Properties[name]; !ok {
-			t.Errorf("property %q missing after merge", name)
-		}
+	var got []string
+	for name := range a.Properties.ByIndex() {
+		got = append(got, name)
 	}
 
-	if len(a.Properties) != 4 {
-		t.Errorf("want 4 properties after merge, got %d", len(a.Properties))
+	// b's own come after a's, in b's order, so the same document always gives the same result
+	want := []string{"p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z", "a", "b", "c"}
+	if !slices.Equal(got, want) {
+		t.Errorf("got properties %q after merge, want %q", got, want)
 	}
 }
 
@@ -278,6 +280,50 @@ func TestDocument_ThresholdDependent(t *testing.T) {
 
 	if len(d.Components.Schemas) != 2 {
 		t.Errorf("threshold 0.5: want 2 schemas (no merge), got %d", len(d.Components.Schemas))
+	}
+}
+
+// TestDocument_SimilarKeepsWhatDiffers: two objects that share their properties stay apart where merging them would
+// lose what one of them says besides.
+func TestDocument_SimilarKeepsWhatDiffers(t *testing.T) {
+	t.Parallel()
+
+	for name, tc := range map[string]struct {
+		countA, countB string // the property count of each
+		besidesB       string // what only the second says
+		merge          bool
+	}{
+		"nothing":               {`{"type": "integer"}`, `{"type": "integer"}`, ``, true},
+		"required":              {`{"type": "integer"}`, `{"type": "integer"}`, `, "required": ["id"]`, true},
+		"readOnly":              {`{"type": "integer"}`, `{"type": "integer"}`, `, "readOnly": true`, false},
+		"xml":                   {`{"type": "integer"}`, `{"type": "integer"}`, `, "xml": {"name": "b"}`, false},
+		"no other properties":   {`{"type": "integer"}`, `{"type": "integer"}`, `, "additionalProperties": false`, false},
+		"allOf":                 {`{"type": "integer"}`, `{"type": "integer"}`, `, "allOf": [{"required": ["id"]}]`, false},
+		"integer and number":    {`{"type": "integer", "format": "int32"}`, `{"type": "number"}`, ``, true},
+		"bounded and any":       {`{"type": "integer", "maximum": 3}`, `{"type": "number"}`, ``, false},
+		"enum and any":          {`{"type": "integer", "enum": [1, 2]}`, `{"type": "number"}`, ``, false},
+		"both bounded the same": {`{"type": "integer", "maximum": 3}`, `{"type": "number", "maximum": 3}`, ``, true},
+	} {
+		t.Run(name, func(t *testing.T) {
+			t.Parallel()
+
+			doc, err := openapi.LoadFromDataJSON([]byte(`{"openapi": "3.1.0", "info": {"title": "t", "version": "1"},
+				"paths": {}, "components": {"schemas": {
+					"A": {"type": "object", "properties": {"id": {"type": "string"}, "count": ` + tc.countA + `}},
+					"B": {"type": "object", "properties": {"id": {"type": "string"}, "count": ` + tc.countB + `}` + tc.besidesB + `}
+				}}}`))
+			if err != nil {
+				t.Fatal(err)
+			}
+
+			if err := Document(doc, Config{MinSimilarity: 0.5}); err != nil {
+				t.Fatal(err)
+			}
+
+			if got := len(doc.Components.Schemas) == 1; got != tc.merge {
+				t.Errorf("merged: %t, want %t", got, tc.merge)
+			}
+		})
 	}
 }
 
