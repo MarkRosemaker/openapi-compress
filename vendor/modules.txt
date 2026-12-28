@@ -22,7 +22,7 @@ github.com/MarkRosemaker/openapi-compare/schema
 # github.com/MarkRosemaker/openapi-edit v0.0.0-20261225200441-81ddb15c97b3
 ## explicit; go 1.27
 github.com/MarkRosemaker/openapi-edit
-# github.com/MarkRosemaker/openapi-enrich v0.0.0-20261226141633-6a2b5f1fabde
+# github.com/MarkRosemaker/openapi-enrich v0.0.0-20261228212940-61104287f636
 ## explicit; go 1.27
 github.com/MarkRosemaker/openapi-enrich
 # github.com/MarkRosemaker/openapi-merge v0.0.0-20261226141614-fec0f8504de2
